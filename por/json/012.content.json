@@ -24,6 +24,12 @@
 "end_ref_usfm": "PSA 1:6"
 },
 {
+"start_ref": "23041008",
+"start_ref_usfm": "ISA 41:8",
+"end_ref": "23041016",
+"end_ref_usfm": "ISA 41:16"
+},
+{
 "start_ref": "40003001",
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
@@ -228,6 +234,12 @@
 "start_ref_usfm": "1SA 28:15",
 "end_ref": "09028025",
 "end_ref_usfm": "1SA 28:25"
+},
+{
+"start_ref": "12023008",
+"start_ref_usfm": "2KI 23:8",
+"end_ref": "12023014",
+"end_ref_usfm": "2KI 23:14"
 },
 {
 "start_ref": "14035001",

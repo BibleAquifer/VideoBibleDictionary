@@ -242,6 +242,18 @@
 "end_ref_usfm": "EZR 6:12"
 },
 {
+"start_ref": "23028023",
+"start_ref_usfm": "ISA 28:23",
+"end_ref": "23028029",
+"end_ref_usfm": "ISA 28:29"
+},
+{
+"start_ref": "23041008",
+"start_ref_usfm": "ISA 41:8",
+"end_ref": "23041016",
+"end_ref_usfm": "ISA 41:16"
+},
+{
 "start_ref": "40003001",
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
@@ -362,6 +374,18 @@
 "start_ref_usfm": "1KI 13:11",
 "end_ref": "11013022",
 "end_ref_usfm": "1KI 13:22"
+},
+{
+"start_ref": "12013014",
+"start_ref_usfm": "2KI 13:14",
+"end_ref": "12013025",
+"end_ref_usfm": "2KI 13:25"
+},
+{
+"start_ref": "12023015",
+"start_ref_usfm": "2KI 23:15",
+"end_ref": "12023020",
+"end_ref_usfm": "2KI 23:20"
 },
 {
 "start_ref": "14016001",

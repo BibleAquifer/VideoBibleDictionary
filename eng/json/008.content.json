@@ -118,6 +118,34 @@
 }
 },
 {
+"content_id": "a2675",
+"reference_id": 0,
+"version": "1.0.4",
+"title": "Hoe",
+"media_type": "Video",
+"index_reference": "hoe",
+"language": "eng",
+"review_level": "None",
+"content": "<h3>Video Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2675/720p.mp4'><img src='thumbnails/a2675_720p_thumbnail.jpg' /></a> (40 seconds)</p><p align='center'><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2675/720p.mp4'>link</a></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "01045001",
+"start_ref_usfm": "GEN 45:1",
+"end_ref": "01045028",
+"end_ref_usfm": "GEN 45:28"
+},
+{
+"start_ref": "09013015",
+"start_ref_usfm": "1SA 13:15",
+"end_ref": "09013023",
+"end_ref_usfm": "1SA 13:23"
+}
+],
+"resource": []
+}
+},
+{
 "content_id": "a145",
 "reference_id": 0,
 "version": "1.0.4",

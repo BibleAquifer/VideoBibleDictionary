@@ -42,5 +42,73 @@
 ],
 "resource": []
 }
+},
+{
+"content_id": "a2635",
+"reference_id": 0,
+"version": "1.0.4",
+"title": "खमीर को आटे में गूंथना",
+"media_type": "Video",
+"index_reference": "खमीर को आटे में गूंथना",
+"language": "hin",
+"review_level": "None",
+"content": "<h3>Video Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2635/720p.mp4'><img src='thumbnails/a2635_720p_thumbnail.jpg' /></a> (0 seconds)</p><p align='center'><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2635/720p.mp4'>link</a></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "40013024",
+"start_ref_usfm": "MAT 13:24",
+"end_ref": "40013035",
+"end_ref_usfm": "MAT 13:35"
+},
+{
+"start_ref": "40016001",
+"start_ref_usfm": "MAT 16:1",
+"end_ref": "40016012",
+"end_ref_usfm": "MAT 16:12"
+},
+{
+"start_ref": "42013018",
+"start_ref_usfm": "LUK 13:18",
+"end_ref": "42013021",
+"end_ref_usfm": "LUK 13:21"
+},
+{
+"start_ref": "46005001",
+"start_ref_usfm": "1CO 5:1",
+"end_ref": "46005013",
+"end_ref_usfm": "1CO 5:13"
+}
+],
+"resource": []
+}
+},
+{
+"content_id": "a2675",
+"reference_id": 0,
+"version": "1.0.4",
+"title": "खुरपी",
+"media_type": "Video",
+"index_reference": "खुरपी",
+"language": "hin",
+"review_level": "None",
+"content": "<h3>Video Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2675/720p.mp4'><img src='thumbnails/a2675_720p_thumbnail.jpg' /></a> (40 seconds)</p><p align='center'><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2675/720p.mp4'>link</a></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "01045001",
+"start_ref_usfm": "GEN 45:1",
+"end_ref": "01045028",
+"end_ref_usfm": "GEN 45:28"
+},
+{
+"start_ref": "09013015",
+"start_ref_usfm": "1SA 13:15",
+"end_ref": "09013023",
+"end_ref_usfm": "1SA 13:23"
+}
+],
+"resource": []
+}
 }
 ]

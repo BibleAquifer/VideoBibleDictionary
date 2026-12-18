@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Video Bible Dictionary</b> © 2025 Word Collective. Released under CC BY-SA 4.0 license. <cite>Video Bible Dictionary</cite> has been adapted in the following languages: Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Video Bible Dictionary</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "VideoBibleDictionary",
-"date_created": "2026-11-19",
+"date_created": "2026-12-18",
 "language": "hin",
 "localizations": [
 "eng",
@@ -47,7 +47,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-19T14:38:27.305562"
+"dateCreated": "2026-12-18T11:19:56.433026"
 },
 "idAuthorities": {
 "aquifer": {
@@ -61,7 +61,7 @@
 "primary": {
 "aquifer": {
 "VideoBibleDictionary": {
-"timestamp": "2026-11-19T14:38:27.305562"
+"timestamp": "2026-12-18T11:19:56.433026"
 }
 }
 },
@@ -139,7 +139,7 @@
 },
 "json/006.content.json": {
 "mimeType": "text/json",
-"size": 9057,
+"size": 9281,
 "scope": {
 "क": [
 "कड़वे सागपात",
@@ -153,17 +153,19 @@
 },
 "json/007.content.json": {
 "mimeType": "text/json",
-"size": 1463,
+"size": 3309,
 "scope": {
 "ख": [
 "खट्टे दाखरस का घड़ा",
-"खट्टे दाखरस का घड़ा"
+"खट्टे दाखरस का घड़ा",
+"खमीर को आटे में गूंथना",
+"खुरपी"
 ]
 }
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 10119,
+"size": 10342,
 "scope": {
 "ग": [
 "गतसमनी का बगीचा",
@@ -176,19 +178,29 @@
 },
 "json/009.content.json": {
 "mimeType": "text/json",
-"size": 3731,
+"size": 771,
 "scope": {
-"च": [
-"चक्की का पाट",
-"चट्टानें",
-"चरनी",
-"चार प्रकार की मिट्टियाँ"
+"घ": [
+"घूँघट"
 ]
 }
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 13460,
+"size": 4395,
+"scope": {
+"च": [
+"चक्की का पाट",
+"चट्टानें",
+"चरनी",
+"चार प्रकार की मिट्टियाँ",
+"चिथड़ा"
+]
+}
+},
+"json/011.content.json": {
+"mimeType": "text/json",
+"size": 13684,
 "scope": {
 "ज": [
 "जंगल या रेगिस्तान",
@@ -200,7 +212,7 @@
 ]
 }
 },
-"json/011.content.json": {
+"json/012.content.json": {
 "mimeType": "text/json",
 "size": 1313,
 "scope": {
@@ -209,7 +221,7 @@
 ]
 }
 },
-"json/012.content.json": {
+"json/013.content.json": {
 "mimeType": "text/json",
 "size": 3151,
 "scope": {
@@ -219,7 +231,7 @@
 ]
 }
 },
-"json/013.content.json": {
+"json/014.content.json": {
 "mimeType": "text/json",
 "size": 3823,
 "scope": {
@@ -229,7 +241,7 @@
 ]
 }
 },
-"json/014.content.json": {
+"json/015.content.json": {
 "mimeType": "text/json",
 "size": 643,
 "scope": {
@@ -238,7 +250,7 @@
 ]
 }
 },
-"json/015.content.json": {
+"json/016.content.json": {
 "mimeType": "text/json",
 "size": 8092,
 "scope": {
@@ -252,28 +264,29 @@
 ]
 }
 },
-"json/016.content.json": {
+"json/017.content.json": {
 "mimeType": "text/json",
-"size": 1732,
+"size": 2404,
 "scope": {
 "प": [
 "पकाई हुई मछली",
+"पैर धोना",
 "प्रेसिपिस पर्वत"
 ]
 }
 },
-"json/017.content.json": {
+"json/018.content.json": {
 "mimeType": "text/json",
-"size": 1013,
+"size": 1124,
 "scope": {
 "फ": [
 "फटकने का सूप"
 ]
 }
 },
-"json/018.content.json": {
+"json/019.content.json": {
 "mimeType": "text/json",
-"size": 4269,
+"size": 4378,
 "scope": {
 "ब": [
 "बकरी की खाल",
@@ -284,9 +297,9 @@
 ]
 }
 },
-"json/019.content.json": {
+"json/020.content.json": {
 "mimeType": "text/json",
-"size": 9533,
+"size": 9645,
 "scope": {
 "म": [
 "मछली की पंखुड़ी",
@@ -300,7 +313,7 @@
 ]
 }
 },
-"json/020.content.json": {
+"json/021.content.json": {
 "mimeType": "text/json",
 "size": 5956,
 "scope": {
@@ -313,7 +326,7 @@
 ]
 }
 },
-"json/021.content.json": {
+"json/022.content.json": {
 "mimeType": "text/json",
 "size": 751,
 "scope": {
@@ -322,7 +335,7 @@
 ]
 }
 },
-"json/022.content.json": {
+"json/023.content.json": {
 "mimeType": "text/json",
 "size": 3649,
 "scope": {
@@ -333,7 +346,7 @@
 ]
 }
 },
-"json/023.content.json": {
+"json/024.content.json": {
 "mimeType": "text/json",
 "size": 5842,
 "scope": {
@@ -343,7 +356,7 @@
 ]
 }
 },
-"json/024.content.json": {
+"json/025.content.json": {
 "mimeType": "text/json",
 "size": 657,
 "scope": {
@@ -352,7 +365,7 @@
 ]
 }
 },
-"json/025.content.json": {
+"json/026.content.json": {
 "mimeType": "text/json",
 "size": 5373,
 "scope": {
@@ -365,7 +378,7 @@
 ]
 }
 },
-"json/026.content.json": {
+"json/027.content.json": {
 "mimeType": "text/json",
 "size": 881,
 "scope": {
@@ -376,11 +389,11 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 4029
+"size": 4086
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
-"size": 2037
+"size": 868
 },
 "md/003.content.md": {
 "mimeType": "text/markdown",
@@ -392,23 +405,27 @@
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 995
+"size": 5149
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 1213
+"size": 3640
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
-"size": 2915
+"size": 4313
+},
+"md/027.content.md": {
+"mimeType": "text/markdown",
+"size": 890
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
-"size": 912
+"size": 1541
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 5091
+"size": 2384
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
@@ -420,35 +437,35 @@
 },
 "md/026.content.md": {
 "mimeType": "text/markdown",
-"size": 890
+"size": 2682
 },
 "md/021.content.md": {
 "mimeType": "text/markdown",
-"size": 838
+"size": 2915
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 1653
+"size": 995
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 3640
+"size": 806
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
-"size": 1216
+"size": 2018
 },
 "md/023.content.md": {
 "mimeType": "text/markdown",
-"size": 2454
+"size": 1906
 },
 "md/024.content.md": {
 "mimeType": "text/markdown",
-"size": 822
+"size": 2454
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
-"size": 3860
+"size": 3922
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
@@ -456,27 +473,27 @@
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 806
+"size": 1822
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 1822
+"size": 1653
 },
 "md/025.content.md": {
 "mimeType": "text/markdown",
-"size": 2682
+"size": 822
 },
 "md/022.content.md": {
 "mimeType": "text/markdown",
-"size": 1906
+"size": 838
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 4278
+"size": 2371
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 2344
+"size": 940
 },
 "pdf/001.content.pdf": {
 "mimeType": "application/pdf",
@@ -504,7 +521,7 @@
 },
 "pdf/007.content.pdf": {
 "mimeType": "application/pdf",
-"size": 34086
+"size": 38689
 },
 "pdf/008.content.pdf": {
 "mimeType": "application/pdf",
@@ -512,73 +529,77 @@
 },
 "pdf/009.content.pdf": {
 "mimeType": "application/pdf",
-"size": 38042
+"size": 30453
 },
 "pdf/010.content.pdf": {
 "mimeType": "application/pdf",
-"size": 42686
+"size": 39703
 },
 "pdf/011.content.pdf": {
 "mimeType": "application/pdf",
-"size": 30282
+"size": 42686
 },
 "pdf/012.content.pdf": {
 "mimeType": "application/pdf",
-"size": 33444
+"size": 30282
 },
 "pdf/013.content.pdf": {
 "mimeType": "application/pdf",
-"size": 34132
+"size": 33444
 },
 "pdf/014.content.pdf": {
 "mimeType": "application/pdf",
-"size": 30215
+"size": 34132
 },
 "pdf/015.content.pdf": {
 "mimeType": "application/pdf",
-"size": 41839
+"size": 30215
 },
 "pdf/016.content.pdf": {
 "mimeType": "application/pdf",
-"size": 35156
+"size": 41839
 },
 "pdf/017.content.pdf": {
 "mimeType": "application/pdf",
-"size": 31469
+"size": 37235
 },
 "pdf/018.content.pdf": {
 "mimeType": "application/pdf",
-"size": 40246
+"size": 31469
 },
 "pdf/019.content.pdf": {
 "mimeType": "application/pdf",
-"size": 46462
+"size": 40246
 },
 "pdf/020.content.pdf": {
 "mimeType": "application/pdf",
-"size": 41304
+"size": 46462
 },
 "pdf/021.content.pdf": {
 "mimeType": "application/pdf",
-"size": 30191
+"size": 41304
 },
 "pdf/022.content.pdf": {
 "mimeType": "application/pdf",
-"size": 34984
+"size": 30191
 },
 "pdf/023.content.pdf": {
 "mimeType": "application/pdf",
-"size": 34974
+"size": 34984
 },
 "pdf/024.content.pdf": {
 "mimeType": "application/pdf",
-"size": 30542
+"size": 34974
 },
 "pdf/025.content.pdf": {
 "mimeType": "application/pdf",
-"size": 41276
+"size": 30542
 },
 "pdf/026.content.pdf": {
+"mimeType": "application/pdf",
+"size": 41276
+},
+"pdf/027.content.pdf": {
 "mimeType": "application/pdf",
 "size": 30883
 }
@@ -2307,6 +2328,23 @@
 }
 }
 },
+"a2635": {
+"content_id": "a2635",
+"reference_id": 0,
+"index_reference": "खमीर को आटे में गूंथना",
+"localizations": {
+"eng": {
+"content_id": "a2635",
+"language": "eng",
+"title": "Kneading Yeast into Dough"
+},
+"por": {
+"content_id": "a2635",
+"language": "por",
+"title": "Amassar o fermento na massa"
+}
+}
+},
 "a175": {
 "content_id": "a175",
 "reference_id": 0,
@@ -2501,6 +2539,35 @@
 }
 }
 },
+"a2675": {
+"content_id": "a2675",
+"reference_id": 0,
+"index_reference": "खुरपी",
+"localizations": {
+"eng": {
+"content_id": "a2675",
+"language": "eng",
+"title": "Hoe"
+}
+}
+},
+"a2667": {
+"content_id": "a2667",
+"reference_id": 0,
+"index_reference": "चिथड़ा",
+"localizations": {
+"eng": {
+"content_id": "a2667",
+"language": "eng",
+"title": "Rag"
+},
+"por": {
+"content_id": "a2667",
+"language": "por",
+"title": "Trapo"
+}
+}
+},
 "a2546": {
 "content_id": "a2546",
 "reference_id": 0,
@@ -2525,6 +2592,18 @@
 }
 }
 },
+"a2768": {
+"content_id": "a2768",
+"reference_id": 0,
+"index_reference": "पैर धोना",
+"localizations": {
+"eng": {
+"content_id": "a2768",
+"language": "eng",
+"title": "Washing Feet"
+}
+}
+},
 "a1444": {
 "content_id": "a1444",
 "reference_id": 0,
@@ -2534,6 +2613,18 @@
 "content_id": "a1444",
 "language": "eng",
 "title": "Hail Falling"
+}
+}
+},
+"a2780": {
+"content_id": "a2780",
+"reference_id": 0,
+"index_reference": "घूँघट",
+"localizations": {
+"eng": {
+"content_id": "a2780",
+"language": "eng",
+"title": "Veil"
 }
 }
 },
