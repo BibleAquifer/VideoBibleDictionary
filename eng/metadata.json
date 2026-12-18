@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Video Bible Dictionary</b> © 2025 Word Collective. Released under CC BY-SA 4.0 license. <cite>Video Bible Dictionary</cite> has been adapted in the following languages: Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Video Bible Dictionary</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "VideoBibleDictionary",
-"date_created": "2026-11-19",
+"date_created": "2026-12-18",
 "language": "eng",
 "localizations": [
 "fra",
@@ -47,7 +47,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-19T14:38:27.056930"
+"dateCreated": "2026-12-18T11:19:56.227072"
 },
 "idAuthorities": {
 "aquifer": {
@@ -61,7 +61,7 @@
 "primary": {
 "aquifer": {
 "VideoBibleDictionary": {
-"timestamp": "2026-11-19T14:38:27.056930"
+"timestamp": "2026-12-18T11:19:56.227072"
 }
 }
 },
@@ -106,7 +106,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 7022,
+"size": 7576,
 "scope": {
 "b": [
 "Basket as a Bushel",
@@ -168,24 +168,26 @@
 },
 "json/007.content.json": {
 "mimeType": "text/json",
-"size": 2288,
+"size": 3168,
 "scope": {
 "g": [
 "Garden of Gethsemane",
 "Garden Tomb",
-"Goat Skin"
+"Goat Skin",
+"Grapes in a Basket"
 ]
 }
 },
 "json/008.content.json": {
 "mimeType": "text/json",
-"size": 5097,
+"size": 5843,
 "scope": {
 "h": [
 "Hail Falling",
 "Hammer and Tent Pegs",
 "Hammer and Tent Pegs",
 "Hammer and Tent Pegs",
+"Hoe",
 "House in the Time of Jesus"
 ]
 }
@@ -204,17 +206,28 @@
 },
 "json/010.content.json": {
 "mimeType": "text/json",
-"size": 4692,
+"size": 1012,
+"scope": {
+"k": [
+"Kneading Yeast into Dough"
+]
+}
+},
+"json/011.content.json": {
+"mimeType": "text/json",
+"size": 6013,
 "scope": {
 "l": [
 "Lampstand",
 "Large Basket",
+"Leaven Mixture",
+"Lifespan of a Flower",
 "Long Sheet of Linen Cloth",
 "Lots"
 ]
 }
 },
-"json/011.content.json": {
+"json/012.content.json": {
 "mimeType": "text/json",
 "size": 5581,
 "scope": {
@@ -227,7 +240,7 @@
 ]
 }
 },
-"json/012.content.json": {
+"json/013.content.json": {
 "mimeType": "text/json",
 "size": 782,
 "scope": {
@@ -236,9 +249,9 @@
 ]
 }
 },
-"json/013.content.json": {
+"json/014.content.json": {
 "mimeType": "text/json",
-"size": 6147,
+"size": 6259,
 "scope": {
 "o": [
 "Oil Lamp",
@@ -247,12 +260,15 @@
 ]
 }
 },
-"json/014.content.json": {
+"json/015.content.json": {
 "mimeType": "text/json",
-"size": 6348,
+"size": 9070,
 "scope": {
 "p": [
+"Paper, Pen and Ink in the New Testament",
 "Pearls",
+"Person Bowing in Respect",
+"Person Shaking Out a Sash",
 "Pine Trees",
 "Pine Trees",
 "Pine Trees",
@@ -264,19 +280,20 @@
 ]
 }
 },
-"json/015.content.json": {
+"json/016.content.json": {
 "mimeType": "text/json",
-"size": 2310,
+"size": 2944,
 "scope": {
 "r": [
+"Rag",
 "Reed Plant",
 "Rooster Crowing"
 ]
 }
 },
-"json/016.content.json": {
+"json/017.content.json": {
 "mimeType": "text/json",
-"size": 18784,
+"size": 18893,
 "scope": {
 "s": [
 "Sackcloth",
@@ -295,9 +312,9 @@
 ]
 }
 },
-"json/017.content.json": {
+"json/018.content.json": {
 "mimeType": "text/json",
-"size": 7081,
+"size": 7305,
 "scope": {
 "t": [
 "Tambourine",
@@ -307,20 +324,30 @@
 ]
 }
 },
-"json/018.content.json": {
+"json/019.content.json": {
 "mimeType": "text/json",
-"size": 3097,
+"size": 3208,
 "scope": {
 "u": [
 "Unleavened Bread"
 ]
 }
 },
-"json/019.content.json": {
+"json/020.content.json": {
 "mimeType": "text/json",
-"size": 20556,
+"size": 749,
+"scope": {
+"v": [
+"Veil"
+]
+}
+},
+"json/021.content.json": {
+"mimeType": "text/json",
+"size": 21766,
 "scope": {
 "w": [
+"Washing Feet",
 "Watchtower for a Vineyard",
 "Wheat Ready For Harvest",
 "Wheat with Heads of Grain",
@@ -337,7 +364,7 @@
 ]
 }
 },
-"json/020.content.json": {
+"json/022.content.json": {
 "mimeType": "text/json",
 "size": 1520,
 "scope": {
@@ -348,7 +375,7 @@
 },
 "md/008.content.md": {
 "mimeType": "text/markdown",
-"size": 2299
+"size": 2613
 },
 "md/009.content.md": {
 "mimeType": "text/markdown",
@@ -364,23 +391,23 @@
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 2298
+"size": 2618
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 5871
+"size": 1538
 },
 "md/020.content.md": {
 "mimeType": "text/markdown",
-"size": 949
+"size": 820
 },
 "md/017.content.md": {
 "mimeType": "text/markdown",
-"size": 2314
+"size": 5886
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
-"size": 2000
+"size": 872
 },
 "md/005.content.md": {
 "mimeType": "text/markdown",
@@ -388,19 +415,23 @@
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 2623
+"size": 2722
+},
+"md/021.content.md": {
+"mimeType": "text/markdown",
+"size": 6691
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 831
+"size": 2298
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 1246
+"size": 4328
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
-"size": 1452
+"size": 1798
 },
 "md/006.content.md": {
 "mimeType": "text/markdown",
@@ -412,19 +443,23 @@
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
-"size": 3267
+"size": 2013
 },
 "md/013.content.md": {
 "mimeType": "text/markdown",
-"size": 1996
+"size": 831
+},
+"md/022.content.md": {
+"mimeType": "text/markdown",
+"size": 949
 },
 "md/019.content.md": {
 "mimeType": "text/markdown",
-"size": 6305
+"size": 1201
 },
 "md/018.content.md": {
 "mimeType": "text/markdown",
-"size": 1184
+"size": 2350
 },
 "pdf/001.content.pdf": {
 "mimeType": "application/pdf",
@@ -452,11 +487,11 @@
 },
 "pdf/007.content.pdf": {
 "mimeType": "application/pdf",
-"size": 33514
+"size": 35188
 },
 "pdf/008.content.pdf": {
 "mimeType": "application/pdf",
-"size": 36937
+"size": 38452
 },
 "pdf/009.content.pdf": {
 "mimeType": "application/pdf",
@@ -464,45 +499,53 @@
 },
 "pdf/010.content.pdf": {
 "mimeType": "application/pdf",
-"size": 35481
+"size": 30056
 },
 "pdf/011.content.pdf": {
 "mimeType": "application/pdf",
-"size": 37533
+"size": 39111
 },
 "pdf/012.content.pdf": {
 "mimeType": "application/pdf",
-"size": 30494
+"size": 37533
 },
 "pdf/013.content.pdf": {
 "mimeType": "application/pdf",
-"size": 33870
+"size": 30494
 },
 "pdf/014.content.pdf": {
 "mimeType": "application/pdf",
-"size": 43628
+"size": 33870
 },
 "pdf/015.content.pdf": {
 "mimeType": "application/pdf",
-"size": 31783
+"size": 49513
 },
 "pdf/016.content.pdf": {
 "mimeType": "application/pdf",
-"size": 51165
+"size": 33232
 },
 "pdf/017.content.pdf": {
 "mimeType": "application/pdf",
-"size": 35051
+"size": 51165
 },
 "pdf/018.content.pdf": {
 "mimeType": "application/pdf",
-"size": 29790
+"size": 35051
 },
 "pdf/019.content.pdf": {
 "mimeType": "application/pdf",
-"size": 51017
+"size": 29790
 },
 "pdf/020.content.pdf": {
+"mimeType": "application/pdf",
+"size": 29537
+},
+"pdf/021.content.pdf": {
+"mimeType": "application/pdf",
+"size": 52665
+},
+"pdf/022.content.pdf": {
 "mimeType": "application/pdf",
 "size": 29552
 }
@@ -2392,6 +2435,23 @@
 }
 }
 },
+"a2635": {
+"content_id": "a2635",
+"reference_id": 0,
+"index_reference": "kneading yeast into dough",
+"localizations": {
+"hin": {
+"content_id": "a2635",
+"language": "hin",
+"title": "खमीर को आटे में गूंथना"
+},
+"por": {
+"content_id": "a2635",
+"language": "por",
+"title": "Amassar o fermento na massa"
+}
+}
+},
 "a175": {
 "content_id": "a175",
 "reference_id": 0,
@@ -2603,6 +2663,35 @@
 }
 }
 },
+"a2675": {
+"content_id": "a2675",
+"reference_id": 0,
+"index_reference": "hoe",
+"localizations": {
+"hin": {
+"content_id": "a2675",
+"language": "hin",
+"title": "खुरपी"
+}
+}
+},
+"a2667": {
+"content_id": "a2667",
+"reference_id": 0,
+"index_reference": "rag",
+"localizations": {
+"hin": {
+"content_id": "a2667",
+"language": "hin",
+"title": "चिथड़ा"
+},
+"por": {
+"content_id": "a2667",
+"language": "por",
+"title": "Trapo"
+}
+}
+},
 "a2546": {
 "content_id": "a2546",
 "reference_id": 0,
@@ -2627,6 +2716,18 @@
 }
 }
 },
+"a2768": {
+"content_id": "a2768",
+"reference_id": 0,
+"index_reference": "washing feet",
+"localizations": {
+"hin": {
+"content_id": "a2768",
+"language": "hin",
+"title": "पैर धोना"
+}
+}
+},
 "a1444": {
 "content_id": "a1444",
 "reference_id": 0,
@@ -2636,6 +2737,18 @@
 "content_id": "a1444",
 "language": "hin",
 "title": "ओले पड़ना"
+}
+}
+},
+"a2780": {
+"content_id": "a2780",
+"reference_id": 0,
+"index_reference": "veil",
+"localizations": {
+"hin": {
+"content_id": "a2780",
+"language": "hin",
+"title": "घूँघट"
 }
 }
 },
@@ -2656,6 +2769,12 @@
 "title": "मुर्गे की बाँग"
 }
 }
+},
+"a2724": {
+"content_id": "a2724",
+"reference_id": 0,
+"index_reference": "grapes in a basket",
+"localizations": {}
 },
 "a2218": {
 "content_id": "a2218",
@@ -2679,6 +2798,36 @@
 "content_id": "a2119",
 "reference_id": 0,
 "index_reference": "woman with head and face covered",
+"localizations": {}
+},
+"a2681": {
+"content_id": "a2681",
+"reference_id": 0,
+"index_reference": "paper pen and ink in the new testament",
+"localizations": {}
+},
+"a2735": {
+"content_id": "a2735",
+"reference_id": 0,
+"index_reference": "person bowing in respect",
+"localizations": {}
+},
+"a2661": {
+"content_id": "a2661",
+"reference_id": 0,
+"index_reference": "lifespan of a flower",
+"localizations": {}
+},
+"a2742": {
+"content_id": "a2742",
+"reference_id": 0,
+"index_reference": "leaven mixture",
+"localizations": {}
+},
+"a2792": {
+"content_id": "a2792",
+"reference_id": 0,
+"index_reference": "person shaking out a sash",
 "localizations": {}
 }
 }

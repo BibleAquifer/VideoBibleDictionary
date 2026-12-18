@@ -82,5 +82,39 @@
 ],
 "resource": []
 }
+},
+{
+"content_id": "a2724",
+"reference_id": 0,
+"version": "1.0.4",
+"title": "Grapes in a Basket",
+"media_type": "Video",
+"index_reference": "grapes in a basket",
+"language": "eng",
+"review_level": "None",
+"content": "<h3>Video Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2724/720p.mp4'><img src='thumbnails/a2724_720p_thumbnail.jpg' /></a> (20 seconds)</p><p align='center'><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2724/720p.mp4'>link</a></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "07008001",
+"start_ref_usfm": "JDG 8:1",
+"end_ref": "07008003",
+"end_ref_usfm": "JDG 8:3"
+},
+{
+"start_ref": "10016001",
+"start_ref_usfm": "2SA 16:1",
+"end_ref": "10016004",
+"end_ref_usfm": "2SA 16:4"
+},
+{
+"start_ref": "46009001",
+"start_ref_usfm": "1CO 9:1",
+"end_ref": "46009014",
+"end_ref_usfm": "1CO 9:14"
+}
+],
+"resource": []
+}
 }
 ]

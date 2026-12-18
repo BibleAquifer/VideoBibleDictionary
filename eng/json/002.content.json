@@ -292,10 +292,40 @@
 "end_ref_usfm": "1CH 12:7"
 },
 {
+"start_ref": "14017010",
+"start_ref_usfm": "2CH 17:10",
+"end_ref": "14017019",
+"end_ref_usfm": "2CH 17:19"
+},
+{
 "start_ref": "14018028",
 "start_ref_usfm": "2CH 18:28",
 "end_ref": "14018034",
 "end_ref_usfm": "2CH 18:34"
+},
+{
+"start_ref": "14026001",
+"start_ref_usfm": "2CH 26:1",
+"end_ref": "14026015",
+"end_ref_usfm": "2CH 26:15"
+},
+{
+"start_ref": "14035020",
+"start_ref_usfm": "2CH 35:20",
+"end_ref": "14035027",
+"end_ref_usfm": "2CH 35:27"
+},
+{
+"start_ref": "16004001",
+"start_ref_usfm": "NEH 4:1",
+"end_ref": "16004014",
+"end_ref_usfm": "NEH 4:14"
+},
+{
+"start_ref": "16004015",
+"start_ref_usfm": "NEH 4:15",
+"end_ref": "16004023",
+"end_ref_usfm": "NEH 4:23"
 },
 {
 "start_ref": "23005026",
@@ -304,10 +334,10 @@
 "end_ref_usfm": "ISA 5:30"
 },
 {
-"start_ref": "49006010",
-"start_ref_usfm": "EPH 6:10",
-"end_ref": "49006020",
-"end_ref_usfm": "EPH 6:20"
+"start_ref": "23041001",
+"start_ref_usfm": "ISA 41:1",
+"end_ref": "23041007",
+"end_ref_usfm": "ISA 41:7"
 }
 ],
 "resource": []
