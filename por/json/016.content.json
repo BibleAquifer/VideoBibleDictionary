@@ -83,6 +83,28 @@
 }
 },
 {
+"content_id": "a2667",
+"reference_id": 0,
+"version": "1.0.4",
+"title": "Trapo",
+"media_type": "Video",
+"index_reference": "trapo",
+"language": "por",
+"review_level": "None",
+"content": "<h3>Video Content</h3>\n<p><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2667/720p.mp4'><img src='thumbnails/a2667_720p_thumbnail.jpg' /></a> (0 seconds)</p><p align='center'><a href='https://s3.amazonaws.com/cbbt-er.public/media/videos/a2667/720p.mp4'>link</a></p>",
+"associations": {
+"passage": [
+{
+"start_ref": "44019011",
+"start_ref_usfm": "ACT 19:11",
+"end_ref": "44019020",
+"end_ref_usfm": "ACT 19:20"
+}
+],
+"resource": []
+}
+},
+{
 "content_id": "a2",
 "reference_id": 0,
 "version": "1.0.4",
@@ -279,6 +301,18 @@
 "end_ref_usfm": "EZR 6:12"
 },
 {
+"start_ref": "23028023",
+"start_ref_usfm": "ISA 28:23",
+"end_ref": "23028029",
+"end_ref_usfm": "ISA 28:29"
+},
+{
+"start_ref": "23041008",
+"start_ref_usfm": "ISA 41:8",
+"end_ref": "23041016",
+"end_ref_usfm": "ISA 41:16"
+},
+{
 "start_ref": "40003001",
 "start_ref_usfm": "MAT 3:1",
 "end_ref": "40003017",
@@ -399,6 +433,18 @@
 "start_ref_usfm": "1KI 13:11",
 "end_ref": "11013022",
 "end_ref_usfm": "1KI 13:22"
+},
+{
+"start_ref": "12013014",
+"start_ref_usfm": "2KI 13:14",
+"end_ref": "12013025",
+"end_ref_usfm": "2KI 13:25"
+},
+{
+"start_ref": "12023015",
+"start_ref_usfm": "2KI 23:15",
+"end_ref": "12023020",
+"end_ref_usfm": "2KI 23:20"
 },
 {
 "start_ref": "14016001",
