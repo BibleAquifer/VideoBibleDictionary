@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Video Bible Dictionary</b> © 2025 Word Collective. Released under CC BY-SA 4.0 license. <cite>Video Bible Dictionary</cite> has been adapted in the following languages: Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Video Bible Dictionary</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "VideoBibleDictionary",
-"date_created": "2026-11-19",
+"date_created": "2026-12-18",
 "language": "fra",
 "localizations": [
 "eng",
@@ -47,7 +47,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-19T14:38:27.221344"
+"dateCreated": "2026-12-18T11:19:56.341345"
 },
 "idAuthorities": {
 "aquifer": {
@@ -61,7 +61,7 @@
 "primary": {
 "aquifer": {
 "VideoBibleDictionary": {
-"timestamp": "2026-11-19T14:38:27.221344"
+"timestamp": "2026-12-18T11:19:56.341345"
 }
 }
 },
@@ -103,7 +103,7 @@
 },
 "json/002.content.json": {
 "mimeType": "text/json",
-"size": 7969,
+"size": 8192,
 "scope": {
 "b": [
 "bâton",
@@ -126,7 +126,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 3636,
+"size": 3748,
 "scope": {
 "d": [
 "Désert ou désert"
@@ -199,7 +199,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 1085,
+"size": 1194,
 "scope": {
 "n": [
 "Neige"
@@ -208,7 +208,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 4134,
+"size": 4358,
 "scope": {
 "o": [
 "Olivier",
@@ -260,7 +260,7 @@
 },
 "json/016.content.json": {
 "mimeType": "text/json",
-"size": 8440,
+"size": 8664,
 "scope": {
 "t": [
 "Tapis de couchage",
@@ -285,15 +285,15 @@
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 1234
+"size": 1251
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 874
+"size": 889
 },
 "md/016.content.md": {
 "mimeType": "text/markdown",
-"size": 2718
+"size": 2752
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
@@ -305,11 +305,11 @@
 },
 "md/002.content.md": {
 "mimeType": "text/markdown",
-"size": 2547
+"size": 2580
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 1498
+"size": 1535
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",

@@ -66,6 +66,12 @@
 "end_ref_usfm": "NEH 8:18"
 },
 {
+"start_ref": "23041017",
+"start_ref_usfm": "ISA 41:17",
+"end_ref": "23041020",
+"end_ref_usfm": "ISA 41:20"
+},
+{
 "start_ref": "40026036",
 "start_ref_usfm": "MAT 26:36",
 "end_ref": "40026046",
@@ -176,6 +182,12 @@
 "start_ref_usfm": "NEH 13:10",
 "end_ref": "16013014",
 "end_ref_usfm": "NEH 13:14"
+},
+{
+"start_ref": "16013015",
+"start_ref_usfm": "NEH 13:15",
+"end_ref": "16013022",
+"end_ref_usfm": "NEH 13:22"
 },
 {
 "start_ref": "40009014",
