@@ -29,7 +29,7 @@
 },
 "adaptation_notice": "<p><b>Video Bible Dictionary</b> © 2025 Word Collective. Released under CC BY-SA 4.0 license. <cite>Video Bible Dictionary</cite> has been adapted in the following languages: Tok Pisin, عربي, Français, हिंदी, Bahasa Indonesia, Português, Русский, Español, Kiswahili, 简体中文 from <cite>Video Bible Dictionary</cite> © 2025 Word Collective. Released under CC BY-SA 4.0 license by Mission Mutual</p>",
 "resource_code": "VideoBibleDictionary",
-"date_created": "2026-11-19",
+"date_created": "2026-12-18",
 "language": "spa",
 "localizations": [
 "eng",
@@ -47,7 +47,7 @@
 "version": "1.0.0",
 "category": "source",
 "defaultLocale": "en",
-"dateCreated": "2026-11-19T14:38:27.472643"
+"dateCreated": "2026-12-18T11:19:56.611598"
 },
 "idAuthorities": {
 "aquifer": {
@@ -61,7 +61,7 @@
 "primary": {
 "aquifer": {
 "VideoBibleDictionary": {
-"timestamp": "2026-11-19T14:38:27.472643"
+"timestamp": "2026-12-18T11:19:56.611598"
 }
 }
 },
@@ -93,7 +93,7 @@
 "ingredients": {
 "json/001.content.json": {
 "mimeType": "text/json",
-"size": 3280,
+"size": 3392,
 "scope": {
 "a": [
 "Acantilados",
@@ -130,7 +130,7 @@
 },
 "json/004.content.json": {
 "mimeType": "text/json",
-"size": 3616,
+"size": 3728,
 "scope": {
 "d": [
 "Desierto"
@@ -201,7 +201,7 @@
 },
 "json/011.content.json": {
 "mimeType": "text/json",
-"size": 1620,
+"size": 1732,
 "scope": {
 "o": [
 "Odre"
@@ -210,7 +210,7 @@
 },
 "json/012.content.json": {
 "mimeType": "text/json",
-"size": 17010,
+"size": 17121,
 "scope": {
 "p": [
 "Palo",
@@ -252,7 +252,7 @@
 },
 "json/015.content.json": {
 "mimeType": "text/json",
-"size": 13759,
+"size": 14206,
 "scope": {
 "t": [
 "Torre de vigilancia para un viñedo",
@@ -280,11 +280,11 @@
 },
 "md/004.content.md": {
 "mimeType": "text/markdown",
-"size": 1235
+"size": 1253
 },
 "md/011.content.md": {
 "mimeType": "text/markdown",
-"size": 938
+"size": 958
 },
 "md/010.content.md": {
 "mimeType": "text/markdown",
@@ -300,11 +300,11 @@
 },
 "md/012.content.md": {
 "mimeType": "text/markdown",
-"size": 5569
+"size": 5586
 },
 "md/015.content.md": {
 "mimeType": "text/markdown",
-"size": 4203
+"size": 4274
 },
 "md/007.content.md": {
 "mimeType": "text/markdown",
@@ -316,7 +316,7 @@
 },
 "md/001.content.md": {
 "mimeType": "text/markdown",
-"size": 1392
+"size": 1410
 },
 "md/014.content.md": {
 "mimeType": "text/markdown",
